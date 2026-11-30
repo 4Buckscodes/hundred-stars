@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowRight, ArrowDown, Menu, X, MessageCircle, Phone, ShieldCheck, Droplets, Sparkles, CheckCircle2, Layers3, Building2, Play, MoveUpRight } from "lucide-react";
 
 const whatsapp = "https://wa.me/2347017906269?text=Hello%20Hundred%20Stars%2C%20I%27d%20like%20to%20enquire%20about%20your%20PVC%20panels.";
@@ -13,7 +13,7 @@ const photos = {
 };
 const navLinks = [["Products", "#products"], ["Projects", "#projects"], ["Colours", "#colours"], ["About", "#about"]];
 
-const fadeUp = {
+const fadeUp: Variants = {
   hidden: { opacity: 0, y: 34 },
   show: { opacity: 1, y: 0, transition: { duration: .7, ease: "easeOut" } },
 };
