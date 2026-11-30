@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, ArrowDown, Menu, X, MessageCircle, Phone, ShieldCheck, Droplets, Sparkles, CheckCircle2, Layers3, Palette, Building2 } from "lucide-react";
+import { ArrowRight, ArrowDown, Menu, X, MessageCircle, Phone, ShieldCheck, Droplets, Sparkles, CheckCircle2, Layers3, Building2 } from "lucide-react";
 
 const whatsapp = "https://wa.me/2347017906269?text=Hello%20Hundred%20Stars%2C%20I%27d%20like%20to%20enquire%20about%20your%20PVC%20panels.";
 const photos = {
@@ -87,7 +87,7 @@ export default function Home() {
 
     <section id="colours" className="px-6 py-24 sm:py-32"><div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[.8fr_1.2fr]">
       <div><SectionHeading eyebrow="Colour & texture catalogue" title="Find a finish that feels right." copy="Browse the numbered colour and texture samples supplied by Hundred Stars. Use the sample codes when asking our team about availability and product details."/><a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full border border-[#d4b96b]/60 px-6 py-3 text-xs font-semibold text-[#e6d18c] transition hover:bg-[#e6d18c] hover:text-black">Ask about a colour <ArrowRight size={14}/></a></div>
-      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-white p-3 sm:p-5"><Image src={photos.catalogue} alt="Hundred Stars numbered PVC panel colour and texture sample catalogue, codes 001 to 044" width={720} height={1200} sizes="(max-width:1024px) 100vw,55vw" className="h-auto w-full rounded-xl object-contain"/></div>
+      <div className="overflow-hidden rounded-[2rem] border border-white/10 bg-white p-3 sm:p-5"><Image src={photos.catalogue} alt="Hundred Stars numbered PVC panel colour and texture sample catalogue, codes 001 to 044" width={360} height={1132} sizes="(max-width:1024px) 100vw,55vw" className="h-auto w-full rounded-xl object-contain"/></div>
     </div></section>
 
     <section id="about" className="border-y border-white/10 bg-[#101411] px-6 py-24 sm:py-28"><div className="mx-auto max-w-7xl">
