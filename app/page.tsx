@@ -15,7 +15,7 @@ const navLinks = [["Products", "#products"], ["Projects", "#projects"], ["Colour
 
 const fadeUp = {
   hidden: { opacity: 0, y: 34 },
-  show: { opacity: 1, y: 0, transition: { duration: .7, ease: [0.22, 1, 0.36, 1] } },
+  show: { opacity: 1, y: 0, transition: { duration: .7, ease: "easeOut" } },
 };
 
 function Reveal({ children, className = "", delay = 0 }: { children: React.ReactNode; className?: string; delay?: number }) {
@@ -67,7 +67,7 @@ export default function Home() {
       <div className="absolute inset-0 bg-gradient-to-t from-[#080a09] via-transparent to-[#080a09]/25"/>
       <ParticleField/>
       <div className="relative z-10 mx-auto w-full max-w-7xl">
-        <motion.div initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.85,ease:[.22,1,.36,1]}} className="max-w-4xl">
+        <motion.div initial={{opacity:0,y:30}} animate={{opacity:1,y:0}} transition={{duration:.85,ease:"easeOut"}} className="max-w-4xl">
           <motion.span initial={{opacity:0,scale:.94}} animate={{opacity:1,scale:1}} transition={{delay:.2,duration:.6}} className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-black/25 px-4 py-2 text-[9px] uppercase tracking-[.28em] text-white/75"><Sparkles size={12} className="text-[#e6d18c]"/> PVC panels & interior finishes</motion.span>
           <h1 className="mt-8 text-6xl font-black leading-[.92] tracking-[-.075em] sm:text-8xl lg:text-[7.5rem]">Make every<br/><span className="gold-text">surface matter.</span></h1>
           <p className="mt-7 max-w-xl text-base font-light leading-8 text-white/75 sm:text-lg">Explore PVC wall and ceiling panel finishes that bring a considered, polished look to residential and commercial spaces.</p>
